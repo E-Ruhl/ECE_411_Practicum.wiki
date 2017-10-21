@@ -1,5 +1,7 @@
 [**Home**](http://github.com/E-Ruhl/ECE_411_Practicum/wiki)
 
++ [Project Requirements and Information](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/PracticumProjectDescription.pdf
+
 **Datasheets**
 + [Atmel 8-bit AVR-Microcontroller-ATmega328-328P](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf)
 + [Grid-EYE Specifications](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/AMG8833%20Thermal%20Image%20Camera/Grid-EYE_SPECIFICATIONS(Reference).pdf)
