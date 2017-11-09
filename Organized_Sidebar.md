@@ -11,3 +11,5 @@
 **Course Assignments**
 + [Project Proposals](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Project_Proposals.txt)
 + [Project Proposal & Product Design Specifications](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Product%20Design%20Specification.pdf)
++ [Project Schedule](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Project%20Calendar.mpp)
++ [Block Diagram](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Thermal%20Imaging%20HUD%20Block%20Diagram.pdf)
