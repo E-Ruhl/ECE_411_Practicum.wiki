@@ -1,6 +1,7 @@
 [**Home**](http://github.com/E-Ruhl/ECE_411_Practicum/wiki)
 
 + [Project Requirements and Information](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/PracticumProjectDescription.pdf)
++ [Photo Documentation](https://github.com/E-Ruhl/ECE_411_Practicum/tree/master/Photo%20Documentation)
 
 **Datasheets**
 + [Atmel 8-bit AVR-Microcontroller-ATmega328-328P](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf)
