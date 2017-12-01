@@ -14,3 +14,4 @@
 + [Project Proposal & Product Design Specifications](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Product%20Design%20Specification.pdf)
 + [Project Schedule](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Project%20Calendar/Project%20Calendar.pdf)
 + [Block Diagram](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Thermal%20Imaging%20HUD%20Block%20Diagram.pdf)
++ [Test Plan](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Project%20planning%20Docs/Test%20Case/Test%20Plan.pdf)
