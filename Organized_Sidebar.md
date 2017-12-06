@@ -9,6 +9,9 @@
 + [SSD1331_1.2 OLED screen](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/SSD1331%20OLED%20controller/SSD1331_1.2.pdf)
 + [Adafruit AMG8833 8x8 Thermal Camera Sensor](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/AMG8833%20Thermal%20Image%20Camera/adafruit-amg8833-8x8-thermal-camera-sensor.pdf)
 
+**Component Information**
++ [Component Info](https://github.com/E-Ruhl/ECE_411_Practicum/wiki/Components-Info)
+
 **Course Assignments**
 + [Project Proposals](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Project_Proposals.txt)
 + [Project Proposal & Product Design Specifications](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Product%20Design%20Specification.pdf)
