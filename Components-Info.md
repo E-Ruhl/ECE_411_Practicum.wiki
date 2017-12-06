@@ -7,7 +7,7 @@
 
 ## PCB and Hardware Components
 * Potentiometer (2M Ohms) ($3.55)
-* LiPo Battery
+* LiPo Battery (3.7V 300mAh) ($1.39)
 * Crystal Resinator (10MHz) ($1.69)
 * IC Controller Li-ION (4.2V) ($0.59)
 * x2 NPN Transistor ($0.34)
@@ -34,7 +34,7 @@
 
 ## Project Casing
 * Lense ($0.20)
-* Mirror ($)
-* Acrylic ($)
+* Mirror ($0.20)
+* Acrylic ($0.00/Reclaim)
 * 3D Printed Casing ($8.20)
-* Masking Tape ($)
+* Masking Tape ($0.05)
