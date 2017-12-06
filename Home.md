@@ -22,3 +22,5 @@
 ### Breadboard Prototype
 ![](https://raw.githubusercontent.com/E-Ruhl/ECE_411_Practicum/master/Photo%20Documentation/Prototype%20Board%20Wiring.jpg)
 ![](https://raw.githubusercontent.com/E-Ruhl/ECE_411_Practicum/master/Photo%20Documentation/Prototype%20Breadboard%20Wiring.jpg)
+![](https://raw.githubusercontent.com/E-Ruhl/ECE_411_Practicum/master/Photo%20Documentation/First_Working_Prototype.jpg)
+![](https://raw.githubusercontent.com/E-Ruhl/ECE_411_Practicum/master/Photo%20Documentation/Testing_Prototype.jpg)
