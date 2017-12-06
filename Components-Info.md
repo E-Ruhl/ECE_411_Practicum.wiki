@@ -34,5 +34,7 @@
 
 ## Project Casing
 * Lense ($0.20)
+* Mirror ($)
+* Acrylic ($)
 * 3D Printed Casing ($8.20)
 * Masking Tape ($)
