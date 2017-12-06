@@ -7,6 +7,7 @@
 
 ## PCB and Hardware Components
 * Potentiometer (2M Ohms) ($3.55)
+* LiPo Battery
 * Crystal Resinator (10MHz) ($1.69)
 * IC Controller Li-ION (4.2V) ($0.59)
 * x2 NPN Transistor ($0.34)
