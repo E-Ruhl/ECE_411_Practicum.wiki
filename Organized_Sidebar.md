@@ -18,3 +18,4 @@
 + [Project Schedule](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Project%20Calendar/Project%20Calendar.pdf)
 + [Block Diagram](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Thermal%20Imaging%20HUD%20Block%20Diagram.pdf)
 + [Test Plan](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Project%20planning%20Docs/Test%20Case/Test%20Plan.pdf)
++ [Bill of Materials](https://github.com/E-Ruhl/ECE_411_Practicum/blob/master/Project%20planning%20Docs/Bill%20of%20Materials-%20Group%2017_%20Thermal%20Imaging%20HUD%20-%20Sheet1.pdf)
